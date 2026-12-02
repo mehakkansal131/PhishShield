@@ -339,3 +339,20 @@ python research\validate_dataset.py
 - **Module 6 — integration and testing:** Shared navigation, research/help pages, dataset degraded-mode handling, route integration, workflow tests, and local-only instructions connect the modules. Continue reviewing false positives as the dataset grows.
 
 The instructor and dashboard pages remain educational development pages without authentication; production access control and multi-user deployment are outside the current project scope.
+
+
+---
+
+## Project Screenshots
+
+### 1. Instructor Dashboard
+![PhishShield Dashboard](screenshots/dashboard.png)
+
+### 2. Campaign Management
+![Campaign Management](screenshots/campaign_management.png)
+
+### 3. Participant Workflow
+![Participant Workflow](screenshots/participant_workflow.png)
+
+### 4. Email Analysis
+![Email Analysis](screenshots/email_analysis.png)
